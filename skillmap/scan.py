@@ -7,7 +7,7 @@
 kind 분류:
   user         ~/.claude/skills/*
   plugin       ~/.claude/plugins/cache/<마켓>/<플러그인>/<버전>/ 아래 (플러그인별 최신 버전만, 이전 버전은 stale_plugin_versions에 기록)
-  marketplace  ~/.claude/plugins/marketplaces/ 아래 (마켓플레이스 미러 사본)
+  marketplace  ~/.claude/plugins/marketplaces/ 아래 (미러 사본: 개별 행 없이 marketplace_mirrors에 마켓별 개수만 기록)
   archive      경로에 'archive' 가 들어간 폴더 (백업본)
   project      --project-root 아래 **/.claude/skills/*
 경로의 홈 디렉터리는 '~' 로 마스킹한다.
@@ -59,6 +59,13 @@ def classify(path: str, default_kind: str) -> str:
     return default_kind
 
 
+def mask_path(full: str, home: str) -> str:
+    """홈 경로는 '~', 그 밖에 사용자명과 정확히 일치하는 경로 구성요소는 '<user>' 로 바꾼다."""
+    p = full.replace(home, "~", 1) if full.startswith(home) else full
+    user = re.escape(Path(home).name)
+    return re.sub(rf"(?<=/){user}(?=/|$)", "<user>", p)
+
+
 def entry(md: Path, default_kind: str, home: str):
     d = md.parent
     name, desc = parse_front(md)
@@ -67,7 +74,7 @@ def entry(md: Path, default_kind: str, home: str):
     return {
         "name": name or d.name,
         "kind": classify(full, default_kind),
-        "path": full.replace(home, "~", 1) if full.startswith(home) else full,
+        "path": mask_path(full, home),
         "description": desc,
         "files": len(files),
         "modified": datetime.fromtimestamp(max((p.stat().st_mtime for p in files), default=0), timezone.utc).strftime("%Y-%m-%d"),
@@ -130,13 +137,21 @@ def main():
         if s["_full"] not in seen:
             seen.add(s["_full"]); uniq.append(s)
     kept, stale = keep_latest_plugin_versions(uniq)
+    mirrors = defaultdict(int)  # 마켓플레이스 미러는 행 대신 마켓별 개수만 기록
+    rows = []
     for s in kept:
-        s.pop("_full")
+        if s["kind"] == "marketplace":
+            mirrors[s["path"].split("/.claude/plugins/marketplaces/")[-1].split("/")[0]] += 1
+        else:
+            s.pop("_full")
+            rows.append(s)
+    kept = rows
     data = {
         "device": a.device,
         "os": f"{platform.system()} {platform.release()}",
         "scanned_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "stale_plugin_versions": stale,
+        "marketplace_mirrors": dict(sorted(mirrors.items())),
         "skills": sorted(kept, key=lambda s: (s["name"], s["path"])),
     }
     if a.out == "-":

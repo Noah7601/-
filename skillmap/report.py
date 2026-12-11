@@ -29,18 +29,22 @@ def main():
     for d in devs:
         c = Counter(s["kind"] for s in d["skills"])
         stale = sum(len(v) for v in d.get("stale_plugin_versions", {}).values())
+        mirrors = sum(d.get("marketplace_mirrors", {}).values())
         L.append(f"| {d['device']} | {d['os']} | {c['user']} | {c['plugin']} | {c['project']} | "
-                 f"{c['marketplace']} | {c['archive']} | {stale} | {d['scanned_at']} |")
+                 f"{mirrors} | {c['archive']} | {stale} | {d['scanned_at']} |")
 
     L += ["", "## 활성 스킬 현황", "",
-          "상태: ✅ 모든 사본 동일 / ⚠️ 버전 불일치(해시 다름) / 🔁 같은 기기에 중복 / 1️⃣ 단일 사본", "",
+          "상태: ✅ 모든 사본 동일 / ⚠️ 기기 간 버전 불일치(해시 다름) / 🔀 한 기기 안에서만 내용 다름 / 🔁 같은 기기에 중복 / 1️⃣ 단일 사본", "",
           "| 스킬 | 상태 | 위치 (기기: 종류 · 해시 · 수정일 · 경로) |", "|---|---|---|"]
     issues = []
     for name in sorted(by_name):
         items = by_name[name]
         hashes = {s["hash"] for _, s in items}
         per_dev = Counter(dv for dv, _ in items)
-        if len(hashes) > 1:
+        if len(hashes) > 1 and len(per_dev) == 1:
+            st = "🔀 같은 기기 내 내용 다름"
+            issues.append(f"- 🔀 `{name}`: 한 기기 안에서 위치별 내용이 다름 (예: 플러그인 내 `.openclaw/skills` 변형). 기기 간 불일치 아님")
+        elif len(hashes) > 1:
             st = "⚠️ 버전 불일치"; issues.append(f"- ⚠️ `{name}`: 해시 {len(hashes)}종 ({', '.join(sorted(hashes))})")
         elif any(c > 1 for c in per_dev.values()):
             st = "🔁 중복"
@@ -61,7 +65,10 @@ def main():
             stale_lines.append(f"- {d['device']} · `{k}`: 이전 버전 {len(v)}개 ({v[0]} … {v[-1]})")
     L += ["", "## 정리 후보 (목록만, 삭제는 직접 판단)", "", "### 오래된 플러그인 캐시 버전", ""]
     L += stale_lines or ["- 없음"]
-    L += ["", "### 보관본·마켓플레이스 미러 (비교 대상 아님)", ""]
+    L += ["", "### 마켓플레이스 미러 (개수만, 비교 대상 아님)", ""]
+    mir = [f"- {d['device']} · {k}: {v}개" for d in devs for k, v in d.get("marketplace_mirrors", {}).items()]
+    L += mir or ["- 없음"]
+    L += ["", "### 보관본 (비교 대상 아님)", ""]
     if side:
         L += ["| 스킬 | 종류 | 기기 | 경로 |", "|---|---|---|---|"]
         for name in sorted(side):

@@ -1,0 +1,615 @@
+{
+ "device": "macbook-air",
+ "os": "Darwin 27.3.0",
+ "scanned_at": "2026-12-11 07:44 UTC",
+ "stale_plugin_versions": {
+  "claude-plugins-official/claude-code-setup": [
+   "1.0.0"
+  ],
+  "thedotmack/claude-mem": [
+   "17.0.2",
+   "17.1.1",
+   "17.1.2",
+   "17.1.3",
+   "17.2.0",
+   "17.2.1",
+   "17.2.2",
+   "17.2.4",
+   "17.2.6",
+   "17.3.0",
+   "17.3.1"
+  ]
+ },
+ "marketplace_mirrors": {
+  "claude-plugins-official": 62,
+  "hwpx": 3,
+  "kordoc": 2,
+  "ponytail": 12,
+  "prompts.chat": 4,
+  "thedotmack": 46,
+  "typesafe-ai": 1
+ },
+ "skills": [
+  {
+   "name": "access",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/claude-plugins-official/telegram/0.0.7/skills/access",
+   "hash": "082d35df006a",
+   "modified": "2026-08-23"
+  },
+  {
+   "name": "agent-browser",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/slide-master/.claude/skills/agent-browser",
+   "hash": "dd491d53824a",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "agent-cost-report",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/agent-cost-report",
+   "hash": "61cc565ed5e8",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "babysit",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/babysit",
+   "hash": "1e0610afc611",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "backup-setup",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/backup-setup",
+   "hash": "f72c28bc7c45",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "banner-design",
+   "kind": "project",
+   "path": "~/projects/Codex/2026-08-25/new-chat-2/work/ui-ux-pro-max-skill/.claude/skills/banner-design",
+   "hash": "2d091c7f9fd9",
+   "modified": "2026-08-24"
+  },
+  {
+   "name": "brand",
+   "kind": "project",
+   "path": "~/projects/Codex/2026-08-25/new-chat-2/work/ui-ux-pro-max-skill/.claude/skills/brand",
+   "hash": "1fd43f9acaa0",
+   "modified": "2026-08-24"
+  },
+  {
+   "name": "build",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/build",
+   "hash": "a0608ffe9dfa",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "build-and-release",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/build-and-release",
+   "hash": "3100825260c9",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "buzz-cli",
+   "kind": "project",
+   "path": "~/projects/APP/buzz/.claude/skills/sprout-cli",
+   "hash": "8b76553951b9",
+   "modified": "2026-08-17"
+  },
+  {
+   "name": "ccs-align",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/ccs-align",
+   "hash": "ef69233bb4b7",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "check-tools",
+   "kind": "archive",
+   "path": "~/projects/ai-control/_archive/20261128-232321/Users/<user>/.claude/skills/check-tools",
+   "hash": "7d23bbbb99ff",
+   "modified": "2026-08-23"
+  },
+  {
+   "name": "childhood",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/childhood",
+   "hash": "fbc3adbae0c7",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "claude-automation-recommender",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/claude-plugins-official/claude-code-setup/1.0.1/skills/claude-automation-recommender",
+   "hash": "84c404176a83",
+   "modified": "2026-12-06"
+  },
+  {
+   "name": "cloud-sync",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/cloud-sync",
+   "hash": "92d54f598caf",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "codex-image",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/.claude/skills/codex-image",
+   "hash": "3f90a8af0164",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "codex-image",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/slide-master/.claude/skills/codex-image",
+   "hash": "3f90a8af0164",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "configure",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/claude-plugins-official/telegram/0.0.7/skills/configure",
+   "hash": "9fde8a077a0d",
+   "modified": "2026-08-23"
+  },
+  {
+   "name": "design",
+   "kind": "project",
+   "path": "~/projects/Codex/2026-08-25/new-chat-2/work/ui-ux-pro-max-skill/.claude/skills/design",
+   "hash": "f1312950d317",
+   "modified": "2026-08-24"
+  },
+  {
+   "name": "design-is",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/design-is",
+   "hash": "ff06318a22cc",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "design-system",
+   "kind": "project",
+   "path": "~/projects/Codex/2026-08-25/new-chat-2/work/ui-ux-pro-max-skill/.claude/skills/design-system",
+   "hash": "ae55d8b42b18",
+   "modified": "2026-08-24"
+  },
+  {
+   "name": "design-taste-frontend",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/slide-master/.claude/skills/design-taste-frontend",
+   "hash": "6d838b246d0e",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "desktop-screenshot",
+   "kind": "project",
+   "path": "~/projects/APP/buzz/.claude/skills/desktop-screenshot",
+   "hash": "568bad1f03c2",
+   "modified": "2026-08-17"
+  },
+  {
+   "name": "diagram-design",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/.claude/skills/diagram-design",
+   "hash": "f17d512ff373",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "diagram-design",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/slide-master/.claude/skills/diagram-design",
+   "hash": "f17d512ff373",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "do",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/do",
+   "hash": "ac80a2338872",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "file-pinboard",
+   "kind": "user",
+   "path": "~/.claude/skills/file-pinboard",
+   "hash": "6cefb0e1ae28",
+   "modified": "2026-11-23"
+  },
+  {
+   "name": "graphify",
+   "kind": "archive",
+   "path": "~/projects/ai-control/_archive/20261128-232321/Users/<user>/.claude/skills/graphify",
+   "hash": "71ca5d05d835",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "handoff",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/handoff",
+   "hash": "2d04378bdea2",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "how-it-works",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/how-it-works",
+   "hash": "2427b85caa27",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "hwp",
+   "kind": "archive",
+   "path": "~/projects/ai-control/_archive/20261128-232321/Users/<user>/.claude/skills/hwp",
+   "hash": "1607de52472e",
+   "modified": "2026-10-25"
+  },
+  {
+   "name": "hwpx",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/hwpx/hwpx-plugin/2.4.0-core.6.8.0.automation.7.3.4/skills/hwpx",
+   "hash": "f80cfedd95d7",
+   "modified": "2026-10-17"
+  },
+  {
+   "name": "image-to-code",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/slide-master/.claude/skills/image-to-code",
+   "hash": "58517b03b2a0",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "insane-search",
+   "kind": "archive",
+   "path": "~/projects/ai-control/_archive/20261128-232321/Users/<user>/.claude/skills/insane-search",
+   "hash": "3419c7ccd2d2",
+   "modified": "2026-11-03"
+  },
+  {
+   "name": "jev-browser",
+   "kind": "archive",
+   "path": "~/projects/ai-control/_archive/20261128-232321/Users/<user>/.claude/skills/jev-browser",
+   "hash": "875a2f540e28",
+   "modified": "2026-10-20"
+  },
+  {
+   "name": "knowledge-agent",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/knowledge-agent",
+   "hash": "52a8f2c5351a",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "kordoc",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/kordoc/kordoc/4.24.54/skills/kordoc",
+   "hash": "27ee1752dc2e",
+   "modified": "2026-11-08"
+  },
+  {
+   "name": "learn-codebase",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/learn-codebase",
+   "hash": "9142aab83021",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "mail-presend-review",
+   "kind": "archive",
+   "path": "~/projects/ai-control/_archive/20261128-232321/Users/<user>/.claude/skills/mail-presend-review",
+   "hash": "a94be0f39bcc",
+   "modified": "2026-11-12"
+  },
+  {
+   "name": "make-plan",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/make-plan",
+   "hash": "05a10a38728d",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "mem-search",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/mem-search",
+   "hash": "24f9a7a66bfe",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "mode-creator",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/mode-creator",
+   "hash": "3f2a1c619ec0",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "motionsites-web-builder",
+   "kind": "archive",
+   "path": "~/projects/ai-control/_archive/20261128-232321/Users/<user>/.claude/skills/motionsites-web-builder",
+   "hash": "5e474c1c939f",
+   "modified": "2026-11-10"
+  },
+  {
+   "name": "native-enhance-pptx",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/.claude/skills/native-enhance-pptx",
+   "hash": "eea0463fadde",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "native-enhance-pptx",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/slide-master/.claude/skills/native-enhance-pptx",
+   "hash": "eea0463fadde",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "oh-my-issues",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/oh-my-issues",
+   "hash": "a428cf79d806",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "owner-goals",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/owner-goals",
+   "hash": "6cd7378ce387",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "pathfinder",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/pathfinder",
+   "hash": "96bf2edcbffd",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "ponytail",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/ponytail/ponytail/4.9.0/.openclaw/skills/ponytail",
+   "hash": "4fc7f4d702db",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "ponytail",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/ponytail/ponytail/4.9.0/skills/ponytail",
+   "hash": "210fa0831f64",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "ponytail-audit",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/ponytail/ponytail/4.9.0/.openclaw/skills/ponytail-audit",
+   "hash": "250b3e74b96c",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "ponytail-audit",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/ponytail/ponytail/4.9.0/skills/ponytail-audit",
+   "hash": "8b8d72e6ff70",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "ponytail-debt",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/ponytail/ponytail/4.9.0/.openclaw/skills/ponytail-debt",
+   "hash": "d3565adca207",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "ponytail-debt",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/ponytail/ponytail/4.9.0/skills/ponytail-debt",
+   "hash": "0099b82174e3",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "ponytail-gain",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/ponytail/ponytail/4.9.0/.openclaw/skills/ponytail-gain",
+   "hash": "6136f2d5f7ea",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "ponytail-gain",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/ponytail/ponytail/4.9.0/skills/ponytail-gain",
+   "hash": "c45ecba79069",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "ponytail-help",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/ponytail/ponytail/4.9.0/.openclaw/skills/ponytail-help",
+   "hash": "942fbf31c5da",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "ponytail-help",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/ponytail/ponytail/4.9.0/skills/ponytail-help",
+   "hash": "10e8382b1033",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "ponytail-review",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/ponytail/ponytail/4.9.0/.openclaw/skills/ponytail-review",
+   "hash": "73c7fcd31c20",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "ponytail-review",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/ponytail/ponytail/4.9.0/skills/ponytail-review",
+   "hash": "4646594fcd75",
+   "modified": "2026-09-08"
+  },
+  {
+   "name": "ppt-master",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/.claude/skills/ppt-master",
+   "hash": "d95f599ea6f3",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "ppt-master",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/slide-master/.claude/skills/ppt-master",
+   "hash": "d95f599ea6f3",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "ppt-template-fill",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/.claude/skills/ppt-template-fill",
+   "hash": "4a849cba4aaa",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "ppt-template-fill",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/slide-master/.claude/skills/ppt-template-fill",
+   "hash": "4a849cba4aaa",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "prompt-lookup",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/prompts-chat/prompts-chat/1.0.0/skills/prompt-lookup",
+   "hash": "97fa81279a6e",
+   "modified": "2026-09-23"
+  },
+  {
+   "name": "release",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/release",
+   "hash": "76a7fad088ae",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "request-progress",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/request-progress",
+   "hash": "a4d2b82ab147",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "screenpipe",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/screenpipe",
+   "hash": "bd20e7977582",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "setup-claude-tools",
+   "kind": "archive",
+   "path": "~/projects/ai-control/_archive/20261128-232321/Users/<user>/.claude/skills/setup-claude-tools",
+   "hash": "783cc6f912b7",
+   "modified": "2026-08-23"
+  },
+  {
+   "name": "skill-lookup",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/prompts-chat/prompts-chat/1.0.0/skills/skill-lookup",
+   "hash": "1aea49ff7240",
+   "modified": "2026-09-23"
+  },
+  {
+   "name": "slides",
+   "kind": "project",
+   "path": "~/projects/Codex/2026-08-25/new-chat-2/work/ui-ux-pro-max-skill/.claude/skills/slides",
+   "hash": "1249dd10019b",
+   "modified": "2026-08-24"
+  },
+  {
+   "name": "smart-explore",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/smart-explore",
+   "hash": "00e797dbd8e1",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "standup",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/standup",
+   "hash": "3b38ca42a5f6",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "task-observer",
+   "kind": "archive",
+   "path": "~/projects/ai-control/_archive/20261128-232321/Users/<user>/.claude/skills/task-observer",
+   "hash": "d4bfebaf115a",
+   "modified": "2026-08-23"
+  },
+  {
+   "name": "timeline-report",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/timeline-report",
+   "hash": "8d63d81cd8a3",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "typesafe-ai",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/typesafe-ai/typesafe/0.5.7/skills/typesafe-ai",
+   "hash": "9cd84c5e535d",
+   "modified": "2026-10-20"
+  },
+  {
+   "name": "ui-styling",
+   "kind": "project",
+   "path": "~/projects/Codex/2026-08-25/new-chat-2/work/ui-ux-pro-max-skill/.claude/skills/ui-styling",
+   "hash": "3b0c60f982dd",
+   "modified": "2026-08-24"
+  },
+  {
+   "name": "ui-ux-pro-max",
+   "kind": "project",
+   "path": "~/projects/Codex/2026-08-25/new-chat-2/work/ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max",
+   "hash": "9e9ecd76c5a6",
+   "modified": "2026-08-24"
+  },
+  {
+   "name": "version-bump",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/version-bump",
+   "hash": "fc99a9a5bfe9",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "web-design-guidelines",
+   "kind": "project",
+   "path": "~/projects/ppt_작성_에이전트/slide-master/.claude/skills/web-design-guidelines",
+   "hash": "a6a44d5498f7",
+   "modified": "2026-09-11"
+  },
+  {
+   "name": "weekly-digests",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/weekly-digests",
+   "hash": "52e7689ff533",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "what-the",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/what-the",
+   "hash": "89d95f90e429",
+   "modified": "2026-12-09"
+  },
+  {
+   "name": "wowerpoint",
+   "kind": "plugin",
+   "path": "~/.claude/plugins/cache/thedotmack/claude-mem/17.3.2/skills/wowerpoint",
+   "hash": "4c95ca5aa23e",
+   "modified": "2026-12-09"
+  }
+ ]
+}
